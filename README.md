@@ -52,6 +52,4 @@ SMOTE generates synthetic minority samples → gives the model more opportunity 
   - `0` → Legitimate
   - `1` → Fraud
 
----
 
-## 🏗️ Project Structure
